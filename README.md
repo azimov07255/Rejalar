@@ -1,19 +1,19 @@
 # Kunora
 
-Kunora is a lightweight daily planner that runs in the browser.
+Kunlik rejalashtirish uchun brauzerda ishlaydigan yengil ilova.
 
-## Run the app
+## Ishga tushirish
 
-Open `index.html` in a browser. No build step is required. Tasks and focus time are saved locally by default.
+`index.html` faylini brauzerda oching. Build qilish talab qilinmaydi. Vazifalar va fokus vaqti odatiy holatda brauzer xotirasida saqlanadi.
 
-Sign in with an email link from **Hisob** to sync tasks and focus time across devices with Supabase. The app remains usable in local mode if the Supabase client cannot load.
+**Hisob** tugmasi orqali email havolasi bilan kiring — vazifalar va fokus vaqti Supabase’da qurilmalar o‘rtasida sinxronlanadi. Supabase kutubxonasi yuklanmasa ham, ilovani shu qurilmada ishlatish mumkin.
 
 ## Supabase
 
-The browser client uses the project's public publishable key. Never replace it with a secret or service-role key.
+Brauzer ilovasi loyihaning ochiq publishable kalitidan foydalanadi. Uni hech qachon secret yoki service-role kalitiga almashtirmang.
 
-Before deploying, set the Supabase Auth Site URL and add the deployed app URL to the allowed redirect URLs. Email authentication must be enabled. Supabase's default magic-link flow returns users to the configured Site URL.
+Deploydan oldin Supabase Auth sozlamalaridagi Site URL’ni o‘rnating va deployed ilova manzilini ruxsat etilgan redirect URL’lariga qo‘shing. Email orqali autentifikatsiya yoqilgan bo‘lishi kerak. Magic link foydalanuvchini sozlangan Site URL’ga qaytaradi.
 
-Signed-in data is read from the authenticated user's `public.app_state` row and saved through `save_state`. Kunora stores its payload under `data.kunora`, preserving other applications' keys in the shared row. Row access is governed by the table's existing RLS policy.
+Kirgandan so‘ng ilova foydalanuvchiga tegishli `public.app_state` qatorini o‘qiydi va `save_state` funksiyasi orqali saqlaydi. Kunora ma’lumoti `data.kunora` ichida turadi; umumiy qatorning boshqa kalitlari saqlanadi. Qatorga kirishni mavjud RLS siyosati nazorat qiladi.
 
-The Supabase JavaScript client is loaded from jsDelivr at the pinned version `2.120.0`.
+Supabase JavaScript kutubxonasi jsDelivr’dan `2.120.0` versiyasida aniq biriktirilgan.
